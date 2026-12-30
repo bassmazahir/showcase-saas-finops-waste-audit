@@ -1,1 +1,1 @@
-# showcase-saas-finops-waste-audit
+Read-only case study (synthetic data): SaaS and cloud spend reconciliation in Google Colab (Python + DuckDB SQL). Flags duplicate seats, inactive licenses, auto-renewals, and unallocated cost centers. Live demo on interview.
